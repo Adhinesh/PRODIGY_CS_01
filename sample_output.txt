@@ -1,0 +1,112 @@
+=== SCAPY PACKET SNIFFER OUTPUT ===
+
+--- Packet 1 ---
+Ethernet Layer:
+  Destination MAC: ff:ff:ff:ff:ff:ff
+  Source MAC: 08:00:27:98:ab:cd
+  Protocol: IP
+
+IPv4 Layer:
+  Source IP: 192.168.1.100
+  Destination IP: 192.168.1.255
+  Protocol: UDP
+  TTL: 64
+
+UDP Layer:
+  Source Port: 68
+  Destination Port: 67
+  Length: 308
+
+--- Packet 2 ---
+Ethernet Layer:
+  Destination MAC: 08:00:27:12:34:56
+  Source MAC: 08:00:27:98:ab:cd
+  Protocol: IP
+
+IPv4 Layer:
+  Source IP: 192.168.1.100
+  Destination IP: 8.8.8.8
+  Protocol: ICMP
+  TTL: 64
+
+ICMP Layer:
+  Type: Echo request
+  Code: 0
+  Sequence: 1
+
+--- Packet 3 ---
+Ethernet Layer:
+  Destination MAC: 08:00:27:98:ab:cd
+  Source MAC: 08:00:27:12:34:56
+  Protocol: IP
+
+IPv4 Layer:
+  Source IP: 8.8.8.8
+  Destination IP: 192.168.1.100
+  Protocol: ICMP
+  TTL: 119
+
+ICMP Layer:
+  Type: Echo reply
+  Code: 0
+  Sequence: 1
+
+--- Packet 4 ---
+Ethernet Layer:
+  Destination MAC: 08:00:27:12:34:56
+  Source MAC: 08:00:27:98:ab:cd
+  Protocol: IP
+
+IPv4 Layer:
+  Source IP: 192.168.1.100
+  Destination IP: 93.184.216.34
+  Protocol: TCP
+  TTL: 64
+
+TCP Layer:
+  Source Port: 52108
+  Destination Port: 80
+  Flags: S (SYN)
+  Sequence Number: 2389459421
+  Acknowledgment Number: 0
+
+--- Packet 5 ---
+Ethernet Layer:
+  Destination MAC: 08:00:27:98:ab:cd
+  Source MAC: 08:00:27:12:34:56
+  Protocol: IP
+
+IPv4 Layer:
+  Source IP: 93.184.216.34
+  Destination IP: 192.168.1.100
+  Protocol: TCP
+  TTL: 55
+
+TCP Layer:
+  Source Port: 80
+  Destination Port: 52108
+  Flags: S, A (SYN-ACK)
+  Sequence Number: 1847362915
+  Acknowledgment Number: 2389459422
+
+--- Packet 6 ---
+Ethernet Layer:
+  Destination MAC: 08:00:27:12:34:56
+  Source MAC: 08:00:27:98:ab:cd
+  Protocol: IP
+
+IPv4 Layer:
+  Source IP: 192.168.1.100
+  Destination IP: 93.184.216.34
+  Protocol: TCP
+  TTL: 64
+
+TCP Layer:
+  Source Port: 52108
+  Destination Port: 80
+  Flags: A (ACK)
+  Sequence Number: 2389459422
+  Acknowledgment Number: 1847362916
+
+Total packets captured: 6
+Capture duration: 2.34 seconds
